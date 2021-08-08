@@ -4,7 +4,7 @@
 
 2단과 3단을 숫자로 출력
 
-₩₩₩
+```
 package gugudan;
 
 public class gugudan1 {
@@ -35,4 +35,4 @@ public class gugudan1 {
 	}
 
 }
-₩₩₩
+```
